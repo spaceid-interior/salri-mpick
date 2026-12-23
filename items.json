@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sliding-shelf",
+    "title": "고즈닝 주방 싱크대 하부장 슬라이딩 선반",
+    "brand": "고즈닝",
+    "category": "주방정리",
+    "desc": "하부장 깊숙한 곳까지 한 번에 꺼내 쓰는 슬라이딩 선반",
+    "link": "https://link.coupang.com/a/jIobN9PK32",
+    "image": "assets/post1_sliding_shelf.webp",
+    "alt": "하부장 깊숙한 곳까지 슬라이딩 선반으로 꺼내 쓰기 — 살림픽",
+    "post": "https://www.instagram.com/p/DhSbwokDKJg/",
+    "date": "2026-12-23",
+    "new": true
+  },
+  {
+    "id": "shoe-rack",
+    "title": "일상포인트 튼튼한 틈새 신발장 정리대",
+    "brand": "일상포인트",
+    "category": "현관정리",
+    "desc": "좁은 현관 틈새에 쏙 들어가는 9단 신발 정리대",
+    "link": "https://link.coupang.com/a/jHQycQNRYq",
+    "image": "assets/post2_shoe_rack.webp",
+    "alt": "좁은 현관 틈새 신발 정리대 — 살림픽",
+    "post": "https://www.instagram.com/p/DhRl6gCDogI/",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "sponge-holder",
+    "title": "원기화 스텐 304 길이조절 싱크대 수세미걸이 거치대",
+    "brand": "원기화",
+    "category": "주방정리",
+    "desc": "수세미·세제·행주를 한곳에 모아 물빠짐까지 깔끔하게",
+    "link": "https://link.coupang.com/a/jG3mOobnI4",
+    "image": "assets/post3_sponge_holder.webp",
+    "alt": "싱크대 수세미·세제·행주 한 번에 정리 — 살림픽",
+    "post": "https://www.instagram.com/p/DhQXHzJifD9/",
+    "date": "2026-12-22"
+  }
+]

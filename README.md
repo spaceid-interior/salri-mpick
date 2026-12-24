@@ -51,3 +51,9 @@ GitHub Pages 무료 호스팅 · **https://spaceid-interior.github.io/salri-mpic
 
 - 2026-12-24 · 저장소 `spaceid-interior/salri-mpick` (public) · GitHub Pages(main 브랜치 루트) · 소유 계정 `spaceid-interior`
 - 상품 3종: 하부장 슬라이딩 선반(고즈닝) · 틈새 신발장 정리대(일상포인트) · 싱크대 수세미걸이 거치대(원기화)
+
+## 2026-12-24 추가: 여행·숙박 특가 카드
+
+- 상단(안내 문구 아래·상품 목록 위)에 **여행·숙박 특가(광고/AD)** 카드 1장을 `index.html`에 직접 넣었습니다 (items.json 아님 · 살림템 4종 카드와 분리).
+- 이미지 `assets/travel_yangyang_cover.webp` (쏘타스위트 양양 그랑베이 카드뉴스 01_cover, 감성 일러스트) · 링크 `https://link.coupang.com/a/jJ4Cqm9OFg`.
+- 상단 안내·하단 푸터에 영문 대가성 문구를 병기했습니다.

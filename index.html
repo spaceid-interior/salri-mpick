@@ -127,6 +127,8 @@ a { color: inherit; }
   box-shadow: 0 2px 8px rgba(40, 28, 10, .14); backdrop-filter: blur(4px);
 }
 .chip[data-cat="현관정리"] { color: #8A4A17; background: rgba(255, 238, 222, .95); }
+.chip.chip-ad { color: #9A4A10; background: rgba(255, 234, 216, .96); border: 1px solid #FFD5B2; }
+.list-head .count.ad { background: var(--orange-050); color: var(--orange-600); }
 .chip-new {
   position: absolute; right: 12px; top: 12px; z-index: 2;
   font-size: 11px; font-weight: 900; letter-spacing: .06em;
@@ -152,6 +154,11 @@ a { color: inherit; }
 .card-foot { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .card-foot .date { font-size: 11.5px; color: var(--faint); font-weight: 600; }
 .post-link { font-size: 12.5px; font-weight: 700; color: var(--green-700); text-decoration: none; border-bottom: 1px solid rgba(38, 88, 51, .28); padding-bottom: 1px; }
+
+/* ── 여행·숙박 특가 카드(제휴) ────────────────────────────────────────────── */
+.travel .card h3 { font-size: 16.5px; }
+.travel-note { margin: 10px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--faint); }
+.disc-en { display: block; margin-top: 1px; font-weight: 600; }
 
 /* ── 상태 메시지 ─────────────────────────────────────────────────────────── */
 .state { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 0; }
@@ -199,10 +206,36 @@ a { color: inherit; }
 
   <p class="disclosure" role="note">
     <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.8v5.4"/><circle cx="12" cy="7.6" r="1.05" fill="currentColor" stroke="none"/></svg>
-    <span>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    <span>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<span class="disc-en" lang="en">Affiliate link: I may earn a commission at no extra cost.</span></span>
   </p>
 
   <main>
+    <section class="travel" aria-labelledby="travelHead">
+      <div class="list-head">
+        <h2 id="travelHead">여행·숙박 특가</h2>
+        <span class="count ad">광고/AD</span>
+      </div>
+      <article class="card travel-card">
+        <a class="thumb" href="https://link.coupang.com/a/jJ4Cqm9OFg" target="_blank" rel="noopener sponsored nofollow" aria-label="쏘타스위트 양양 그랑베이 — 쿠팡에서 특가 보기">
+          <img src="assets/travel_yangyang_cover.webp" alt="동해 바다 코앞, 1박 9.8만원대 — 쏘타스위트 양양 그랑베이 (와우회원 48% 특가) 감성 일러스트" width="900" height="1125" loading="lazy" decoding="async">
+          <span class="chip chip-ad">광고/AD · 여행특가</span>
+        </a>
+        <div class="card-body">
+          <p class="brand">여행·숙박 특가 · Travel Deal</p>
+          <h3><a href="https://link.coupang.com/a/jJ4Cqm9OFg" target="_blank" rel="noopener sponsored nofollow">쏘타스위트 양양 그랑베이 · Sota Suite Yangyang</a></h3>
+          <p class="desc">낙산해수욕장 도보 1분 · 12/24 확인가 98,800원~(와우 48%) · 날짜/객실별 변동 · 인피니티 풀 2026 시즌 종료</p>
+          <a class="buy" href="https://link.coupang.com/a/jJ4Cqm9OFg" target="_blank" rel="noopener sponsored nofollow">
+            쿠팡에서 특가 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6.5 18.5 12 13 17.5"/></svg>
+          </a>
+          <p class="travel-note">2026-12-24 20:00 KST 확인 기준 · 날짜/객실별 가격 변동 · 감성 일러스트(실제 숙소 사진 아님)</p>
+          <div class="card-foot">
+            <span class="date">2026.12.24 확인</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
     <div class="list-head">
       <h2>오늘의 살림픽 추천</h2>
       <span class="count" id="count">3개</span>
@@ -243,7 +276,7 @@ a { color: inherit; }
 
   <footer class="site-foot">
     <p class="notice">가격·재고·배송·옵션은 쿠팡 상품 페이지에서 확인해 주세요.</p>
-    <p>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>Affiliate link: I may earn a commission at no extra cost.</p>
     <p>© 2026 살림픽 · @salri_mpick</p>
   </footer>
 

@@ -1,5 +1,18 @@
 [
   {
+    "id": "gap-trolley",
+    "title": "리네프 이동식 틈새 스텐리스 트롤리",
+    "brand": "리네프",
+    "category": "세탁실정리",
+    "desc": "폭 15cm 슬림 4단 트롤리로 세제·섬유유연제를 층별로 정리",
+    "link": "https://link.coupang.com/a/jJzKd3jwAu",
+    "image": "assets/post4_gap_trolley.webp",
+    "alt": "세탁기 옆 좁은 틈 15cm로 정리해요 — 이동식 스텐리스 틈새 트롤리 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhUR9OaznYn/",
+    "date": "2026-12-24",
+    "new": true
+  },
+  {
     "id": "sliding-shelf",
     "title": "고즈닝 주방 싱크대 하부장 슬라이딩 선반",
     "brand": "고즈닝",
@@ -9,8 +22,7 @@
     "image": "assets/post1_sliding_shelf.webp",
     "alt": "하부장 깊숙한 곳까지 슬라이딩 선반으로 꺼내 쓰기 — 살림픽",
     "post": "https://www.instagram.com/p/DhSbwokDKJg/",
-    "date": "2026-12-23",
-    "new": true
+    "date": "2026-12-23"
   },
   {
     "id": "shoe-rack",

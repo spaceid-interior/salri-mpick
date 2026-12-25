@@ -1,5 +1,18 @@
 [
   {
+    "id": "half-tray",
+    "title": "실리쿡 하프트레이 5개 세트",
+    "brand": "실리쿡",
+    "category": "냉장고정리",
+    "desc": "손잡이 달린 반투명 트레이로 냉장실·냉동실 식재료를 통째로 꺼내 정리",
+    "link": "https://link.coupang.com/a/jLdOyPwNiu",
+    "image": "assets/post5_half_tray.webp",
+    "alt": "냉장고 속 작은 것들 한 트레이에 모아요 — 실리쿡 하프트레이 5개 세트 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhW1LBaziqq/",
+    "date": "2026-12-25",
+    "new": true
+  },
+  {
     "id": "gap-trolley",
     "title": "리네프 이동식 틈새 스텐리스 트롤리",
     "brand": "리네프",
@@ -9,8 +22,7 @@
     "image": "assets/post4_gap_trolley.webp",
     "alt": "세탁기 옆 좁은 틈 15cm로 정리해요 — 이동식 스텐리스 틈새 트롤리 · 살림픽",
     "post": "https://www.instagram.com/salri_mpick/p/DhUR9OaznYn/",
-    "date": "2026-12-24",
-    "new": true
+    "date": "2026-12-24"
   },
   {
     "id": "sliding-shelf",

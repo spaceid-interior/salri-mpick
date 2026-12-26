@@ -1,5 +1,18 @@
 [
   {
+    "id": "bath-shelf",
+    "title": "코멧 접착식 욕실선반",
+    "brand": "코멧",
+    "category": "욕실정리",
+    "desc": "드릴 없이 타일에 착 붙이는 무타공 선반, 샴푸·바디워시를 한 줄로 정리",
+    "link": "https://link.coupang.com/a/jMSPID4B76",
+    "image": "assets/post6_bath_shelf.webp",
+    "alt": "욕실 벽에 붙이는 선반, 샴푸·바디워시 한곳에 — 코멧 접착식 욕실선반 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhZaSxfT9lK/",
+    "date": "2026-12-26",
+    "new": true
+  },
+  {
     "id": "half-tray",
     "title": "실리쿡 하프트레이 5개 세트",
     "brand": "실리쿡",
@@ -9,8 +22,7 @@
     "image": "assets/post5_half_tray.webp",
     "alt": "냉장고 속 작은 것들 한 트레이에 모아요 — 실리쿡 하프트레이 5개 세트 · 살림픽",
     "post": "https://www.instagram.com/salri_mpick/p/DhW1LBaziqq/",
-    "date": "2026-12-25",
-    "new": true
+    "date": "2026-12-25"
   },
   {
     "id": "gap-trolley",

@@ -1,5 +1,18 @@
 [
   {
+    "id": "drying-rack",
+    "title": "코멧 국내생산 홈 접이식 빨래건조대",
+    "brand": "코멧",
+    "category": "빨래건조",
+    "desc": "조립 없이 펼쳐 쓰는 스테인리스 2단 건조대, 안 쓸 땐 접어서 틈새 보관",
+    "link": "https://link.coupang.com/a/jQcngxwiWa",
+    "image": "assets/post8_drying_rack.webp",
+    "alt": "실내 빨래, 널 곳이 없다면 — 코멧 국내생산 홈 접이식 빨래건조대 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhejUTZzhcx/",
+    "date": "2026-12-28",
+    "new": true
+  },
+  {
     "id": "hangers",
     "title": "코멧 코팅 논슬립 옷걸이 30개",
     "brand": "코멧",
@@ -9,8 +22,7 @@
     "image": "assets/post7_hangers.webp",
     "alt": "옷장 문 열면 흘러내리던 옷, 논슬립 옷걸이로 한 번에 — 코멧 코팅 논슬립 옷걸이 · 살림픽",
     "post": "https://www.instagram.com/salri_mpick/p/Dhb_OmMTL1H/",
-    "date": "2026-12-27",
-    "new": true
+    "date": "2026-12-27"
   },
   {
     "id": "bath-shelf",

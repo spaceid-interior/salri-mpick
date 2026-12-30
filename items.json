@@ -1,5 +1,18 @@
 [
   {
+    "id": "compack",
+    "title": "코멧 이불 압축팩 8개입 + 전용펌프 세트",
+    "brand": "코멧",
+    "category": "침구정리",
+    "desc": "전용 펌프로 공기를 쏙 빼 이불·패딩 부피를 3분의 1로 줄이는 진공 압축팩, 중형 70×100cm 8개입",
+    "link": "https://link.coupang.com/a/jRRTT2jpoO",
+    "image": "assets/post9_compack.webp",
+    "alt": "겨울 이불, 넣을 자리가 없다면 — 코멧 이불 압축팩 8개입 + 전용펌프 세트 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhkFwHAzIn9/",
+    "date": "2026-12-30",
+    "new": true
+  },
+  {
     "id": "drying-rack",
     "title": "코멧 국내생산 홈 접이식 빨래건조대",
     "brand": "코멧",
@@ -9,8 +22,7 @@
     "image": "assets/post8_drying_rack.webp",
     "alt": "실내 빨래, 널 곳이 없다면 — 코멧 국내생산 홈 접이식 빨래건조대 · 살림픽",
     "post": "https://www.instagram.com/salri_mpick/p/DhejUTZzhcx/",
-    "date": "2026-12-28",
-    "new": true
+    "date": "2026-12-28"
   },
   {
     "id": "hangers",

@@ -1,5 +1,17 @@
 [
   {
+    "id": "cable-box",
+    "title": "코멧 멀티탭 케이블 정리함 (화이트)",
+    "brand": "코멧",
+    "category": "전선정리",
+    "desc": "멀티탭·전선을 통째로 숨기는 투명 커버 정리함, 6구 수납·28개 에어홀",
+    "link": "https://link.coupang.com/a/jVbGgZmlbg",
+    "image": "assets/post10_cable_box.webp",
+    "post": "https://www.instagram.com/salri_mpick/p/DhmWgKKTCj8/",
+    "date": "2026-12-31",
+    "new": true
+  },
+  {
     "id": "compack",
     "title": "코멧 이불 압축팩 8개입 + 전용펌프 세트",
     "brand": "코멧",
@@ -9,8 +21,7 @@
     "image": "assets/post9_compack.webp",
     "alt": "겨울 이불, 넣을 자리가 없다면 — 코멧 이불 압축팩 8개입 + 전용펌프 세트 · 살림픽",
     "post": "https://www.instagram.com/salri_mpick/p/DhkFwHAzIn9/",
-    "date": "2026-12-30",
-    "new": true
+    "date": "2026-12-30"
   },
   {
     "id": "drying-rack",

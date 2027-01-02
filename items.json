@@ -1,5 +1,18 @@
 [
   {
+    "id": "pantry-box",
+    "title": "코멧 국내생산 심플한 팬트리 정리함 (화이트, 6개)",
+    "brand": "코멧",
+    "category": "팬트리정리",
+    "desc": "앞이 열린 오픈형 수납함으로 라면·통조림·간식을 종류별로 나눠 정리, 284×140×147mm 화이트 6개",
+    "link": "https://link.coupang.com/a/jYvyyGV4eG",
+    "image": "assets/post12_pantry_box.webp",
+    "alt": "라면·통조림 쌓아둔 선반, 팬트리 정리함으로 칸칸이 — 코멧 국내생산 심플한 팬트리 정리함 · 살림픽",
+    "post": "https://www.instagram.com/salri_mpick/p/DhrciN9Twwo/",
+    "date": "2027-01-02",
+    "new": true
+  },
+  {
     "id": "drawer-tray",
     "title": "Vtopmart 조립식 다용도 서랍 정리 트레이 15p (투명)",
     "brand": "Vtopmart",
@@ -9,8 +22,7 @@
     "image": "assets/post11_drawer_tray.webp",
     "alt": "서랍 속 잡동사니, 뒤엉켜 있죠? 칸 나누는 트레이로 한눈에 — Vtopmart 조립식 서랍 정리 트레이 15p · 살림픽",
     "post": "https://www.instagram.com/p/Dho4LNxzZ3B/",
-    "date": "2027-01-01",
-    "new": true
+    "date": "2027-01-01"
   },
   {
     "id": "cable-box",
